@@ -9,7 +9,7 @@ function App() {
 return(<html>
 <h1>Hlooo!!! Aravindh</h1>
 <p>I am learning React.</p>
-<button>click me </button>
+<button className="click-me">click me</button>
 </html>
 )
   return (
