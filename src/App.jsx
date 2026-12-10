@@ -6,12 +6,7 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
-return(<html>
-<h1>Hlooo!!! Aravindh</h1>
-<p>I am learning React.</p>
-<button className="click-me">click me</button>
-</html>
-)
+
   return (
     <>
       <section id="center">
