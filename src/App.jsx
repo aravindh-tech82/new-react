@@ -9,6 +9,68 @@ function App() {
 
   return (
     <>
+      <nav className="navbar navbar-dark bg-primary p-3">
+        <h3 className="text-white">Student Portal</h3>
+        <div>
+          <a href="#home" className="text-white me-3">Home</a>
+          <a href="#services" className="text-white me-3">Services</a>
+          <a href="#contact" className="text-white">Contact</a>
+        </div>
+      </nav>
+
+      <div id="home" className="text-center bg-light p-5">
+        <h1>Welcome to Student Portal</h1>
+        <p>Manage student information easily.</p>
+        <a href="#services" className="btn btn-primary">Learn More</a>
+      </div>
+
+      <div id="services" className="container my-4">
+        <h2 className="text-center">Our Services</h2>
+        <div className="row text-center">
+
+          <div className="col-md-4 p-3">
+            <div className="card p-3">
+              <h4>Student Records</h4>
+              <p>Manage student details.</p>
+              <button className="btn btn-primary">View Records</button>
+            </div>
+          </div>
+
+          <div className="col-md-4 p-3">
+            <div className="card p-3">
+              <h4>Attendance</h4>
+              <p>Check attendance.</p>
+              <button className="btn btn-success">View Attendance</button>
+            </div>
+          </div>
+
+          <div className="col-md-4 p-3">
+            <div className="card p-3">
+              <h4>Examination</h4>
+              <p>Check examination results.</p>
+              <button className="btn btn-warning">View Results</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div id="contact" className="bg-light text-center p-4">
+        <h2>Contact Us</h2>
+        <p>Email: studentportal@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: Coimbatore</p>
+      </div>
+
+      <footer className="bg-dark text-white text-center p-3">
+        © 2026 Student Portal. All Rights Reserved.
+      </footer>
+    </>
+  )
+
+
+  return (
+    <>
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
